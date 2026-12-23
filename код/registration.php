@@ -12,18 +12,9 @@
 
         <form method="get" action="">
             <div class="mb-3">
-                <label for="login" class="form-label">Логин</label>
-                <input type="text" class="form-control" id="login" name="login" required>
-            </div>
-            <div class="mb-3">
-                <label for="password" class="form-label">Пароль</label>
-                <input type="password" class="form-control" id="password" name="password" required>
-            </div>
-            <div class="mb-3">
                 <label for="full_name" class="form-label">ФИО</label>
                 <input type="text" class="form-control" id="full_name" name="full_name">
-            </div>
-            
+            </div>        
             <div class="mb-3">
                 <div class="form-check form-check-inline">
                     <input class="form-check-input" type="radio" name="gender" id="gender1" value="жен" checked>
@@ -34,7 +25,6 @@
                     <label class="form-check-label" for="gender2">Муж</label>
                 </div>
             </div>
-
             <div class="mb-3">
                 <label for="age" class="form-label">Возраст</label>
                 <input type="number" class="form-control" id="age" name="age">
@@ -47,7 +37,6 @@
                 <label for="height" class="form-label">Рост</label>
                 <input type="number" class="form-control" id="height" name="height">
             </div>
-            
             <div class="mb-3">
                 <label class="form-label" for="physical_activity_level">Уровень физической активности</label>
                 <select class="form-select" name="physical_activity_level" id="physical_activity_level">
@@ -58,7 +47,15 @@
                     <option value="5">5 - экстремальная активность (тяжелая физическая работа/тяжелые тренировки)</option>
                 </select>
             </div>
-
+            <div class="mb-3">
+                <label for="login" class="form-label">Логин</label>
+                <input type="text" class="form-control" id="login" name="login" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Пароль</label>
+                <input type="password" class="form-control" id="password" name="password" required>
+            </div>
+            
             <button type="submit" class="btn btn-success d-block mx-auto" name="btn">Зарегистрироваться</button>
         </form>
 

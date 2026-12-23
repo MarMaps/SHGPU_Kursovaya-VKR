@@ -36,11 +36,10 @@
             </div>
 
             <div class="mb-3">
-                <label class="form-label fw-bold">Категории (приемы пищи):</label>
+                <label class="form-label">Категории (приемы пищи):</label>
                 <?php
                     $con = pg_connect('host=localhost port=5432 dbname=FoodPlan user=postgres password=123456');
-                    // Запрашиваем список приемов пищи (замените названия таблицы и колонок, если они отличаются)
-                    $meals_res = pg_query($con, "SELECT id, meal FROM meals ORDER BY id");
+                    $meals_res = pg_query($con, "SELECT id, meal FROM meals");
                     if ($meals_res) {
                         while ($row = pg_fetch_assoc($meals_res)) {
                             $id = $row['id'];
@@ -55,13 +54,13 @@
                 ?>
             </div>
 
-            <h4>сделать список с неск галочками с указанием категорий - категории к блюду не добавляются, сделать проверку есть ли такое блюдо уже в бд</h4>
+            <!-- <h4>сделать список с неск галочками с указанием категорий - категории к блюду не добавляются, сделать проверку есть ли такое блюдо уже в бд</h4>
             <div class="mb-3">
                 <label for="imageUpload" class="form-label">Выберите изображение</label>
                 <input class="form-control form-control-lg" type="file" id="imageUpload" accept="image/*">
-            </div>
+            </div> -->
 
-            <input type='submit' class="btn btn-success d-block mx-auto" name='btn' value='Добавить'>    
+            <input type='submit' class="btn btn-success d-block mx-auto" name='btn' value='Добавить'>
         </form>
 
         <?php
@@ -79,7 +78,7 @@
                     $result = pg_query($con, $sql);
     
                     if ($result) {
-                        print "<p class='text-center mt-3 text-success'>Ваше блюдо добавлено!</p>";
+                        print "<p class='text-center mt-3 text-success'>Ваше блюдо добавлено</p>";
                     }
                 }
             }
